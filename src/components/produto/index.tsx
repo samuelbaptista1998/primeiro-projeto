@@ -5,11 +5,9 @@ interface produtoProps {
     emEstoque: boolean;
   };
 }
-function Produto({ produto }: produtoProps) {
+function ProdutoComponent({ produto }: produtoProps) {
   return (
     <div>
-      <h1>Produtos</h1>
-
       <h3>{produto.nomeProduto}</h3>
       <p>Preço: R$ {produto.precoProduto}</p>
       <p>{produto.emEstoque ? "Em estoque!" : "Sem Estoque!"}</p>
@@ -18,4 +16,4 @@ function Produto({ produto }: produtoProps) {
     </div>
   );
 }
-export default Produto;
+export default ProdutoComponent;
